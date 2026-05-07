@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="main.css">
+    <title>Document</title>
+</head>
+<body>
+    <center>
+    <h1 style="font-size: 100px;">Carly Quiz</h1>  
+    <h2 id="Likeness_TXT">Likeness: 0</h2>    
+
+    If it reaches 3, you are Carly
+
+    <p id="Question_TXT">Do you want to start?</p>
+
+    <button id="Increase_BTN" onclick="Change(.5)">Yes</button>
+    <button id="Decrease_BTN" onclick="Change(-.5)">No</button>
+    </center>
+</body>
+</html>
+
+<script>
+    let Likeness = 0
+    let Round = 0
+
+    const QUESTION_TXT = document.getElementById("Question_TXT")
+
+    document.getElementById("Likeness_TXT").textContent = "Likeness: " + Likeness
+    function Change(VAL)
+    {
+        Likeness += VAL
+        Round += 1
+        document.getElementById("Likeness_TXT").textContent = "Likeness: " + Likeness
+
+        //Round System
+        if (Round == 1)
+        {
+            QUESTION_TXT.textContent = "Do you like cats?"
+        }
+        if (Round == 2)
+        {
+            QUESTION_TXT.textContent = "Do you have a brother?"
+        }
+        if (Round == 3)
+        {
+            QUESTION_TXT.textContent = "Do you hate people named Isaac?"
+        }
+        if (Round == 4)
+        {
+            QUESTION_TXT.textContent = "Are you a girl?"
+        }
+        if (Round == 5)
+        {
+            QUESTION_TXT.textContent = "Are you bad at geometry?"
+        }
+        if (Round == 6)
+        {
+            QUESTION_TXT.textContent = "THE END"
+        }
+        
+
+        
+        
+    }
+</script>
