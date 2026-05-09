@@ -1,11 +1,23 @@
 p {
+    font-size: 70px;
+
     font-family: Arial, Helvetica, sans-serif;
     font-weight: bolder;
-    color: blue;
+    color: rgb(0, 0, 218);
 }
 
 h1 {
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     font-weight: bolder;
-    color: blue;
+    color: rgb(0, 0, 148);
+}
+
+button {
+    font-size: 20px;
+
+    border-radius: 50px;
+}
+
+body {
+    background-color: rgb(161, 207, 247);
 }

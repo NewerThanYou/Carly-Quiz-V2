@@ -7,11 +7,18 @@
     <title>Document</title>
 </head>
 <body>
+    <a href="GarryQuiz.html">Click me to see the Garry Quiz!</a> 
+    <a href="EddieQuiz.html">Click me to see the Eddie Quiz!</a>
+    <a href="ZayneQuiz.html">Click me to see the Zayne Quiz!</a>
+    <a href="DamienQuiz.html">Click me to see the Damien Quiz!</a>
+    <a href="index.html">Click me to see the Carly Quiz!</a>
     <center>
-    <h1 style="font-size: 100px;">Carly Quiz</h1>  
+    <h1 style="font-size: 200px;">Carly Quiz</h1>  
+
+    <div style="margin-top: 200px;"></div>
     <h2 id="Likeness_TXT">Likeness: 0</h2>    
 
-    If it reaches 3, you are Carly
+    If it reaches 5.5, you are Carly
 
     <p id="Question_TXT">Do you want to start?</p>
 
@@ -26,6 +33,8 @@
     let Round = 0
 
     const QUESTION_TXT = document.getElementById("Question_TXT")
+    const INCREASE_BTN = document.getElementById("Increase_BTN")
+    const DECREASE_BTN = document.getElementById("Decrease_BTN")
 
     document.getElementById("Likeness_TXT").textContent = "Likeness: " + Likeness
     function Change(VAL)
@@ -57,11 +66,39 @@
         }
         if (Round == 6)
         {
-            QUESTION_TXT.textContent = "THE END"
+            QUESTION_TXT.textContent = "Are you mixed race?"
+        }
+        if (Round == 7)
+        {
+            QUESTION_TXT.textContent = "Do you wear glasses?"
+        }
+        if (Round == 8)
+        {
+            QUESTION_TXT.textContent = "Do you like creativity?"
+        }
+        if (Round == 9)
+        {
+            QUESTION_TXT.textContent = "Do you like gay entertainment?"
+        }
+        if (Round == 10)
+        {
+            QUESTION_TXT.textContent = "Do you overthink way too much?"
+        }
+        if (Round == 11)
+        {
+            end()
         }
         
 
         
         
+    }
+
+    function end()
+    {
+        QUESTION_TXT.textContent = "THE END"
+
+        INCREASE_BTN.remove()
+        DECREASE_BTN.remove()
     }
 </script>
